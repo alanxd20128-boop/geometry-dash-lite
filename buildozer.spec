@@ -1,0 +1,21 @@
+[app]
+title = GeometryDashLite
+package.name = geometrydashlite
+package.domain = org.game
+source.dir = .
+source.exts = py,png,jpg,kv,atlas
+version = 0.1
+requirements = python3,kivy
+orientation = landscape
+osx.python_version = 3
+osx.kivy_version = 1.9.1
+fullscreen = 1
+android.permissions = 
+android.api = 31
+android.minapi = 21
+android.sdk = 30
+android.ndk = 23b
+android.ndk_api = 21
+android.archs = arm64-v8a
+icon.filename = 
+presplash.filename = 
